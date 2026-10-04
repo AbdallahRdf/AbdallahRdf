@@ -11,7 +11,7 @@
 # 🛠️ Technologies & Tools
 
 ### 🟢 Backend & Core Engineering
-[![Backend Skills](https://skillicons.dev/icons?i=php,laravel,nodejs,express,java,ts,js,python)](https://skillicons.dev)
+[![Backend Skills](https://skillicons.dev/icons?i=php,laravel,nodejs,express,java,ts,js,python,fastapi)](https://skillicons.dev)
 
 ### 🔵 Databases & Caching
 [![Database Skills](https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis)](https://skillicons.dev)
