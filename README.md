@@ -1,12 +1,10 @@
 <h1 align="left">Hi 👋, I'm Abdallah Radfi</h1>
-<h3 align="left">Software Engineer | Backend & System Architecture 🌐💻</h3>
+<h3 align="left">Software Engineer | Backend & System Architecture</h3>
 
-- 🚀 Graduated with a Master of Excellence in Software Engineering.
-- 🏗️ Focused on building scalable backend networks, microservices architectures, and automation.
-- 📫 How to reach me: **abdallahradfi@gmail.com**
-- 🔗 Connect with me on **[LinkedIn](https://www.linkedin.com/in/abdallah-radfi)**
+- 🎓 Master of Excellence in Software Engineering
+- 🏗️ Focused on building scalable backend systems, microservices architectures, and automation
+- 📫 Reach me at **abdallahradfi@gmail.com** or connect on **[LinkedIn](https://www.linkedin.com/in/abdallah-radfi)**
 
----
 
 # 🛠️ Technologies & Tools
 
@@ -25,8 +23,7 @@
 ### 🧰 Tools & Utilities
 [![Tools](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
 
----
 
-# 📊 GitHub Stats
-![](https://github-readme-streak-stats.herokuapp.com/?user=AbdallahRdf&theme=dark&hide_border=false)<br/><br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdallahRdf&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!-- ---
+ # 📊 GitHub Stats
+![](https://github-readme-streak-stats.herokuapp.com/?user=AbdallahRdf&theme=dark&hide_border=false) -->
